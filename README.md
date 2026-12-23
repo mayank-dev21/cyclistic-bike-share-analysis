@@ -52,3 +52,23 @@ The analysis highlights clear differences in usage patterns between casual rider
 
 **Project Type:** Data Analytics Case Study  
 **Analysis Period:** October 2024 – September 2025
+
+## Tableau Dashboard Preview
+
+![Cyclistic Dashboard](Tableau_Dashboard/Cyclistic%20Bike-Share%20Analysis.svg)
+
+## Skills Demonstrated
+
+- Data cleaning and preprocessing using Python and Pandas
+- Exploratory Data Analysis (EDA)
+- Data aggregation and statistical analysis
+- Data visualisation using Matplotlib and Seaborn
+- Interactive dashboard development using Tableau Public
+- Business insights, interpretation and data-driven recommendations
+
+## Project Files
+
+- [Jupyter Notebook](Cyclistic_Bike-share_Analysis.ipynb)
+- [PDF Report](CyclisticBike_shareAnalysis.pdf)
+- [Tableau Packaged Workbook](Tableau_Dashboard/CyclisticBike-ShareAnalysis.twbx)
+- [Visualizations](Visualizations/)
